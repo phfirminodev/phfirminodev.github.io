@@ -1,0 +1,7 @@
+# Fotos pessoais nao utilizadas no site
+assets/foto-pb.png
+assets/foto-pb-web.png
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

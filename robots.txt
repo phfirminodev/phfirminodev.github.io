@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize a URL abaixo para o seu domínio próprio antes de publicar
+Sitemap: https://pedrofirmino.com.br/sitemap.xml
