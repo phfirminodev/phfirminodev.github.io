@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Termos de Uso | Pedro Firmino</title>
   <meta name="description" content="Termos e Condições de Uso do portfólio de Pedro Firmino.">
   <meta name="theme-color" content="#0b0b0c">
@@ -12,108 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #0b0b0c;
-      --bg-2: #111113;
-      --border: #26262a;
-      --text: #f5f5f7;
-      --muted: #a1a1aa;
-      --dim: #8a8a94;
-      --accent: #ffffff;
-      --display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
-    }
-    body {
-      font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-    .wrap { max-width: 820px; margin: 0 auto; padding: 0 1.5rem; }
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 11, 12, .9);
-    }
-    .nav-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      min-height: 60px;
-    }
-    .logo { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); line-height: 1.25; }
-    .logo b { display: block; color: var(--text); font-weight: 600; letter-spacing: .14em; }
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: .45rem;
-      font-size: .72rem;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: .5rem .9rem;
-      transition: border-color .18s ease, color .18s ease;
-    }
-    .back-link:hover { border-color: var(--accent); color: var(--text); }
-    main { padding: 3.5rem 0 4rem; }
-    h1 {
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: clamp(2.4rem, 5vw, 3.4rem);
-      line-height: 1;
-      letter-spacing: .04em;
-      margin-bottom: .75rem;
-    }
-    .updated {
-      font-size: .78rem;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--dim);
-      margin-bottom: 2.25rem;
-    }
-    section {
-      padding: 1.5rem 0;
-      border-top: 1px solid var(--border);
-    }
-    h2 {
-      font-size: .95rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      margin-bottom: .75rem;
-      color: var(--text);
-    }
-    p, li { color: var(--muted); font-size: .94rem; }
-    p + p { margin-top: .75rem; }
-    ul { padding-left: 1.2rem; margin-top: .5rem; }
-    li + li { margin-top: .4rem; }
-    .inline-link { color: var(--text); border-bottom: 1px solid var(--border); }
-    .inline-link:hover { border-bottom-color: var(--accent); }
-    footer {
-      padding: 1.75rem 0;
-      font-size: .72rem;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--dim);
-      border-top: 1px solid var(--border);
-    }
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-    .footer-legal { display: flex; gap: 1.25rem; flex-wrap: wrap; }
-    .footer-legal a { color: var(--muted); }
-    .footer-legal a:hover { color: var(--text); }
-  </style>
+  <link rel="stylesheet" href="assets/legal.css">
 </head>
 <body>
   <header>
@@ -140,7 +41,7 @@
 
       <section>
         <h2>3. Propriedade intelectual</h2>
-        <p>Todo o conteúdo próprio publicado neste site, incluindo textos, código, layout, identidade visual e fotografia autoral, pertence a Pedro Firmino e não pode ser copiado, reproduzido ou distribuído comercialmente sem autorização prévia por escrito.</p>
+        <p>Todo o conteúdo próprio publicado neste site, incluindo textos, código, layout e identidade visual, pertence a Pedro Firmino e não pode ser copiado, reproduzido ou distribuído comercialmente sem autorização prévia por escrito.</p>
         <p>Nomes, marcas e logotipos de clientes exibidos na seção de projetos pertencem aos seus respectivos titulares e são apresentados apenas como referência de portfólio.</p>
       </section>
 
