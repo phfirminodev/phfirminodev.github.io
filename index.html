@@ -190,9 +190,10 @@
     }
     .hero-bg {
       position: absolute;
-      top: 1.2rem;
+      top: 1.5rem;
       left: 0;
       right: 0;
+      padding-top: .08em;
       text-align: center;
       font-family: var(--display);
       font-size: clamp(6.5rem, 24vw, 19rem);
@@ -204,6 +205,16 @@
       pointer-events: none;
       -webkit-mask-image: linear-gradient(#000 38%, transparent 100%);
       mask-image: linear-gradient(#000 38%, transparent 100%);
+    }
+    .hero-bg span {
+      display: inline-block;
+      will-change: transform;
+      animation: portfolio-wave 4.8s ease-in-out infinite;
+      animation-delay: calc(var(--i) * -0.42s);
+    }
+    @keyframes portfolio-wave {
+      0%, 100% { transform: translateY(0.032em); }
+      50% { transform: translateY(-0.032em); }
     }
     .hero-grid {
       position: relative;
@@ -743,6 +754,7 @@
       html { scroll-behavior: auto; }
       .reveal { opacity: 1; transform: none; transition: none; }
       .btn, .proj, .proj-link .icon, .shot-logo, .shot-badge { transition: none; transform: none; }
+      .hero-bg span { animation: none; transform: none; }
     }
 
     /* ===== RESPONSIVO ===== */
@@ -830,7 +842,7 @@
   <main id="conteudo">
     <!-- HERO -->
     <section class="hero" id="inicio">
-      <div class="hero-bg" aria-hidden="true">PORTFÓLIO</div>
+      <div class="hero-bg" aria-hidden="true"><span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">F</span><span style="--i:5">Ó</span><span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span></div>
       <div class="wrap hero-grid">
         <div class="hero-left">
           <div class="hello">Olá, eu sou</div>
